@@ -1,14 +1,14 @@
-There is three (or maby more) ways to build this system. So are going to go thru here how you can built it. **This will be updated more later on.**
+Here we will give you information on how to build the system and what you need.
 
-# PCB
+Inside each kicad folder theres another folder (yes it's true) that is named bom. There is a html page there you can use when you soldering your pcb boards.
 
-PCB (Printed Cricut Boards) is the professional way to build the system. You only need to soldering the components and you are good to go.
+## Build Target Sensor
+In the kicad folder there a file name bomlistall.csv that have all the components that needed to the pcb.
 
-## My design
+![Target Sensor](https://github.com/olsson82/olshot/blob/main/image/target/targetsensor.png)
 
-If you have no skills on design PCB boards you can use my design. In the GitHub repo under KiCad you will find the files. There is an folder there, named ”order” where all files needed to the pcb manufactor.
+### Do it your self
+If you would like to solder everything your self you can check the schematic above. And check the bomlistall.csv for all the components.
 
-### Components
-
-If you don’t want to soldering yourself you can do this during manufactoring. There are lot of SMB components, that can be hard to soldering if you don’t have the right tools.
-
+### Use the PCB
+The PCB is the recommended way of building. I have prepared this for [JLCPCB](https://jlcpcb.com) manufactoring with all smd components. If you never order from there, take a look at [this](https://www.youtube.com/watch?v=VejO8rDdhzo) youtube video on how you do it. Inside the order folder in kicad folder you find zip file with the pcb layout and also the parts list and position list for the [JLCPCB](https://jlcpcb.com) manufactoring. That partlist holds the parts number that [JLCPCB](https://jlcpcb.com) has. **If you have done changes you should not use this files. Then you need to do new ones.**
