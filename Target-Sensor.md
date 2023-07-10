@@ -52,6 +52,9 @@ PW Switch is for turning on the target. It get's it power from the battery it ha
 It is possible to use Piezo element for vibration sensor. You need to use the External Sensor jst connector.
 You need to add a 1M Ohm resistor between piezo vcc and ground. Connect the VCC on piezo to A0 pin and the ground to ground. The code is the same to use. You can read more [here](https://docs.arduino.cc/built-in-examples/sensors/Knock) on how piezo element works with arduino.
 
+### How to use Digital Shake Switch
+You can use a digital shake switch also, you need to do some changes in the code because they only send high or low. Use any free digital pin and power it thru VDC and ground. Read more about it [here.](https://projecthub.arduino.cc/albertoz/vibration-sensor-module-71e849)
+
 ## How it's works
 The target listen for unique ID numbers that the main unit will send out. If it is the right number, they will activate the hit mode and light up target led.
 
