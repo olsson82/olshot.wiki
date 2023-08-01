@@ -2,6 +2,12 @@ Here we will give you information on how to build the system and what you need.
 
 Inside each kicad folder theres another folder (yes it's true) that is named bom. There is a html page there you can use when you soldering your pcb boards.
 
+## Build Main Unit
+In the kicad folder there a file name bomlistall.csv that have all the components that needed to the pcb. You also need an Nextion Display
+
+![Main Unit](https://github.com/olsson82/olshot/assets/122672087/c18e5ffb-353f-4624-a137-92d6acfb7edc)
+
+
 ## Build Target Sensor
 In the kicad folder there a file name bomlistall.csv that have all the components that needed to the pcb.
 
