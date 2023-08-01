@@ -15,6 +15,9 @@ Pins on the programmer need to be:
 
 **Never use external power when the SPI programmer is connected!! The SPI Programmer will give power to the target board it self.**
 
+## Nextion Display
+You need an nextion display to be able to use this. I have used the 7” basic one for this project. Read more [here](https://nextion.tech/basic-series-introduction/)
+
 ## How it works
 You control it with a touchscreen (Nextion) and you setup each targets that you going to use in the game.
 When a game is started, the main unit will randomly pick a target and send out an signal. When a hit signal returns, it will randomly pick another one. Until game is done.
