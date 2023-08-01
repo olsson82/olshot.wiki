@@ -24,6 +24,8 @@ Next go in to Boards Manager and search for **MiniCore by MCUdude** and install 
 
 ## Importaint about the main unit.
 
+![IMG_3314](https://github.com/olsson82/olshot/assets/122672087/fff6954e-4afa-4e4d-83a1-ee7156934162)
+
 The Pins J6, J7 and J8 needs to be unconnected during programming the bootloader and uploading the code to the chip. This is because of the sd card reader. If you have them connected you will get **Not in sync**
 
 When you have done the programming, you can connect them (Both pins on J6 needs to connect togeter, the same on J7 and J8)
