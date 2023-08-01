@@ -22,6 +22,13 @@ Also check that upload is checked under **Show verbose output during**
 
 Next go in to Boards Manager and search for **MiniCore by MCUdude** and install it.
 
+## Importaint about the main unit.
+
+The Pins J6, J7 and J8 needs to be unconnected during programming the bootloader and uploading the code to the chip. This is because of the sd card reader. If you have them connected you will get **Not in sync**
+
+When you have done the programming, you can connect them (Both pins on J6 needs to connect togeter, the same on J7 and J8)
+
+
 ## Burn the bootloader
 To use the chip you first need to burn the bootloader. Plug in the cable from ISP programmer to the pcb board.
 
