@@ -18,6 +18,18 @@ Pins on the programmer need to be:
 ## Nextion Display
 You need an nextion display to be able to use this. I have used the 7” basic one for this project. Read more [here](https://nextion.tech/basic-series-introduction/)
 
+## How it’s designed
+The main unit needs power from usb. Use an powerbank to power the system. It’s also possible to use 12v but i recommend to use USB power.
+
+### The led
+The led is there to inform when the power is on.
+
+### SD Card
+The sd card is used to store settings and other information. We are using JSON to store the data.
+
+### RTC
+The built in clock module is there so we can get time and date on some data.
+
 ## How it works
 You control it with a touchscreen (Nextion) and you setup each targets that you going to use in the game.
 When a game is started, the main unit will randomly pick a target and send out an signal. When a hit signal returns, it will randomly pick another one. Until game is done.
