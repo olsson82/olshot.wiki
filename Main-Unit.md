@@ -15,6 +15,13 @@ Pins on the programmer need to be:
 
 **Never use external power when the SPI programmer is connected!! The SPI Programmer will give power to the target board it self.**
 
+## Memory limit
+If your goal is to have plenty of targets saved at the same time, you need to redesign pcb to use the **ATmega2560** chip. That is the same chip as the Arduino Mega has. We use the same chip as some Arduino Clones have, and Arduino Nano. There is not the same memory to store the code on that chip.
+
+All variables, library’s, the code uses memory space. You can check by just add the code to arduino and select Arduino Nano and do compile if you add more space for targets. If the limit exceed over 100 % then it is to much.
+
+So if you add in the target array 20 targets space then it will use memory.
+
 ## Nextion Display
 You need an nextion display to be able to use this. I have used the 7” basic one for this project. Read more [here](https://nextion.tech/basic-series-introduction/)
 
