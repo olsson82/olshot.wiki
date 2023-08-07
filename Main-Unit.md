@@ -25,6 +25,9 @@ So if you add in the target array 20 targets space then it will use memory.
 ## Nextion Display
 You need an nextion display to be able to use this. I have used the 7” basic one for this project. Read more [here](https://nextion.tech/basic-series-introduction/)
 
+## Use a raspberry pi with main unit
+If you would like to use an rasperry pi with the main unit, use the RX and TX pins that the nextion display use. Well you also need to do your own code on the main unit.
+
 ## How it’s designed
 The main unit needs power from usb. Use an powerbank to power the system. It’s also possible to use 12v but i recommend to use USB power.
 
