@@ -8,4 +8,6 @@ If you do your own design, keep in mind that there are codes in my nextion desig
 
 **The Set Time has not any function yet, as the clock function is not built in yet.**
 
+The targets battery will be updated when the data is sent back to the main unit. It's part of the arduino code.
+
 Good luck!
