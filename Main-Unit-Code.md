@@ -55,4 +55,13 @@ The **int totalplayer** is how many players are going to play the game. The **in
 **All settings can be adjusted on the touch screen. Under settings, they are saved to the SD card each time you hit the back button.**
 
 ## The Setup
-The setup
+If the SD not working or Radio not working, the program will not start and the power led will blink and stop light for your information.
+During the test keep the myRadio.setPALevel on **RF24_PA_MIN** if you have it on example **RF24_PA_MAX** and have the targets close when you are testing, you will not get a stable connection.
+
+During the setup it will check for config file, if it not there, it will be created. If it there, it will load all settings and highscore on start.
+
+## The loop
+The only thing we keep in the loop is `myNex.NextionListen();` that will watch for info from the nextion display.
+
+## The triggers
+We have 7 **void triggers** in the code. This is the functions for the nextion. Inside the nextion we send commands on buttons with **printh 23 02 54 XX** where the XX is for example **07** for the `void trigger7()` code.
