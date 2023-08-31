@@ -40,6 +40,9 @@ This is an small library that only use a few functions for Nextion displays.
 ## RF24
 Install RF24 library in Arduino library manager.
 
+## RTCLib
+Install RTCLib library in Arduino library manager.
+
 # The code
 Let's talk about the code. There is some stuff you need to know here!
 ## Config & Config file
@@ -84,5 +87,5 @@ All games are combinded in one functon. To activate quicktime we need to call `p
 Depending on your settings, it will loop thru players one by one. The screen informs the next player, and you will hear a beep for 10 times. Also it will use the other settings also like targets, rounds and other stuff.
 
 ## The savehigh
-The save high is to save highscore. **This is still in development, for now it not store the time as the clock function is not built in yet.**
+The save high is to save highscore. **This is still in development**
 It's not an advance higscore, it just show the best hit, or the best time from the games. 
